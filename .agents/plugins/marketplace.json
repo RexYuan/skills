@@ -1,0 +1,16 @@
+{
+  "name": "rexyuan",
+  "interface": { "displayName": "Rex Yuan" },
+  "plugins": [
+    {
+      "name": "technical-svg",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/RexYuan/technical-svg.git",
+        "sha": "377816cc0e123da326f94cf4edf924c6b0bd25e0"
+      },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Developer Tools"
+    }
+  ]
+}
