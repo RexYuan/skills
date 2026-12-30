@@ -7,7 +7,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/RexYuan/technical-svg.git",
-        "sha": "377816cc0e123da326f94cf4edf924c6b0bd25e0"
+        "sha": "63fe09f558c3e394dfa933addb0b5a53fff01cb8"
       },
       "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
       "category": "Developer Tools"
